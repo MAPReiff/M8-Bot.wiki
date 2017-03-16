@@ -18,3 +18,4 @@ Click [here](http://comixsyt.space/m8bot) to invite the bot to your server. You 
 In order to test the bot, simply type "ping" or "pong" (no caps) in any chat where the bot has permission to see it. If the bot replies pong (for ping) or ping (for pong), your test message as well as the reply will disappear.
 
 # Good Job On Completing the M8 Bot Setup!
+## [Add Streamers](https://github.com/MAPReiff/M8-Bot/wiki/Adding-Streamers)      |      [Commands](https://github.com/MAPReiff/M8-Bot/wiki/Bot-Commands)
