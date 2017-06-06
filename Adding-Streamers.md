@@ -9,7 +9,7 @@ Adding mixer streamers is a simple process.
 
 # Process
 ### Step 1: Navigate to the channel where you want M8 Bot to announce.
-### Step 2: In that channel, type !add-streamer BAME_NAME_HERE.
+### Step 2: In that channel, type !add-streamer MIXER_NAME_HERE.
 ### Step 3: Wait for that person to go live on mixer, and check if the message is working.
 ### Here is an example of working messages:
 ![](http://i.imgur.com/vJC67K4.png)
