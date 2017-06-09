@@ -5,7 +5,7 @@ Adding mixer streamers is a simple process.
  1. A channel where M8 Bot has permission to chat
  2. A channel where embeds are enabled (should be on by default)
  3. The name of the mixer streamer you wish to add
- 4. Be the server owner (this is for security reasons)
+ 4. Be the server owner (or have the ADMINISTRATOR permission)
 
 # Process
 ### Step 1: Navigate to the channel where you want M8 Bot to announce.
