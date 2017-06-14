@@ -25,3 +25,5 @@ Help for M8 Bot as of 6/13/17
 * !mystreamers - Lists all the streamers registered to that chat channel.
 * !mixer - Gets info about a mixer user. Usage - !mixer NAME
 * !ping-on/!ping-off - Allows a server owner/admin to decide whether or not M8 Bot can use @here in that channel. The default is on.
+* !insult @name - Used to insult another user.
+* !steam ___ - Used get info on a steam game.
