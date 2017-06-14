@@ -1,7 +1,7 @@
 # Commands
 In addition to stream announcements, M8 Bot has some commands that are sure to spruces up your discord!
 
-Help for M8 Bot as of 6/13/17
+Help for M8 Bot as of 6/14/17
 * !help m8bot - Sends this help Message.
 * !ping - Used to test if the bot is listening. A response should appear and then disappear along with the command.
 * !m8status - Sends a status report of the bot.
